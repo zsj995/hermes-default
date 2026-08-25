@@ -1,0 +1,11 @@
+# 用户私有数据，绝对不能提交！
+.env
+auth.json
+memories/
+sessions/
+logs/
+workspace/
+*_cache/
+local/
+state.db*
+[citation:7][citation:10]
